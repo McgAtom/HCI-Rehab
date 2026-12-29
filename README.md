@@ -8,6 +8,7 @@
 
 - [早期设计与需求依据](research/01-needs.md)
 - [九款康复工具与三个待验证的交互问题](research/02-market.md)
+- [居家训练的两个场景与逐步设计取舍](research/03-home-journey.md)
 - [按日期查看变更](CHANGELOG.md)
 
 ## 使用范围
