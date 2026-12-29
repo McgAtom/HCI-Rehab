@@ -11,6 +11,7 @@
 - [居家训练的两个场景与逐步设计取舍](research/03-home-journey.md)
 - [床旁问题、免触控操作与识别出错后的选择](research/04-interaction.md)
 - [网页原型走查与移动端选择](research/05-prototype.md)
+- [v0.3 手机入口、记录与查房备忘](research/06-mobile.md)
 - [按日期查看变更](CHANGELOG.md)
 
 ## 使用范围
